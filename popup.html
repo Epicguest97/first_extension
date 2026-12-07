@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leet4Modi</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="flagbar"></div>
+  <header>
+    <div class="brand">
+      <span class="brand__mark">4</span>
+      <span>Leet4Modi</span>
+    </div>
+    <span class="chip">EVM CERTIFIED</span>
+  </header>
+
+  <main>
+    <section class="tallies">
+      <div class="tally tally--modi">
+        <div class="tally__label">MODI JI</div>
+        <div class="tally__value" id="votes">0</div>
+        <div class="tally__sub">Accepted</div>
+      </div>
+      <div class="tally tally--congress">
+        <div class="tally__label">CONGRESS</div>
+        <div class="tally__value" id="congressVotes">0</div>
+        <div class="tally__sub">Failed submissions</div>
+      </div>
+    </section>
+    <div class="last-result" id="last">Accepted adds to Modi ji; failed submissions add to Congress.</div>
+
+    <section class="actions">
+      <button id="preview" class="btn btn--primary" type="button">Show test toast</button>
+      <button id="reset" class="btn btn--ghost" type="button">Reset tally</button>
+    </section>
+
+    <section class="settings">
+      <label class="switch">
+        <span>Sound on vote</span>
+        <input type="checkbox" id="sound">
+        <i></i>
+      </label>
+      <label class="switch">
+        <span>Floating tally on LeetCode</span>
+        <input type="checkbox" id="widget">
+        <i></i>
+      </label>
+    </section>
+
+    <section class="ledger">
+      <div class="ledger__head">
+        <span>RECENT VOTES</span>
+        <span class="ledger__count" id="count-label">0 votes</span>
+      </div>
+      <ul id="history" class="ledger__list">
+        <li class="empty">No submissions counted yet.</li>
+      </ul>
+    </section>
+
+    <div class="toast-preview" id="toastPreview" aria-hidden="true">
+      <div class="tp__flag"></div>
+      <div class="tp__kicker">Election Commission of LeetCode</div>
+      <div class="tp__title">aap dimagi naxal hai</div>
+      <div class="tp__sub">Solution failed. <strong>+1 vote credited to Congress.</strong></div>
+      <div class="tp__meta">
+        <span class="tp__stamp">EVM verified ✓</span>
+        <span class="tp__total">Tally: <b data-votes>0</b> / <b data-congress-votes>0</b></span>
+      </div>
+    </div>
+  </main>
+
+  <footer>Not affiliated with LeetCode. Modi ji has not endorsed this. Yet.</footer>
+  <script src="popup.js"></script>
+</body>
+</html>
